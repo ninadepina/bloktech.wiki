@@ -1,25 +1,25 @@
 ## Concept
 * [Ideas & Concept](https://github.com/ninadepina/bloktech/wiki/concept)
-* [Job Stories](https://github.com/cmda-bt/pt-course-20-21/wiki/story)
-* [Requirements](https://github.com/cmda-bt/pt-course-20-21/wiki/requirements)
-* [Interface](https://github.com/cmda-bt/pt-course-20-21/wiki/interface)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-20-21/wiki/design)
+* [Job Stories](https://github.com/ninadepina/bloktech/wiki/story)
+* [Requirements](https://github.com/ninadepina/bloktech/wiki/requirements)
+* [Interface](https://github.com/ninadepina/bloktech/wiki/interface)
+* [Design & Styling](https://github.com/ninadepina/bloktech/wiki/design)
 
 ## Configuration
-* [Version Control](https://github.com/cmda-bt/pt-course-20-21/wiki/git)
-* [Text Editor](https://github.com/cmda-bt/pt-course-20-21/wiki/editor)
-* [Command Line](https://github.com/cmda-bt/pt-course-20-21/wiki/cli)
-* [Coding standards](https://github.com/cmda-bt/pt-course-20-21/wiki/standards)
-* [Linters](https://github.com/cmda-bt/pt-course-20-21/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-20-21/wiki/deployment)
+* [Version Control](https://github.com/ninadepina/bloktech/wiki/git)
+* [Text Editor](https://github.com/ninadepina/bloktech/wiki/editor)
+* [Command Line](https://github.com/ninadepina/bloktech/wiki/cli)
+* [Coding standards](https://github.com/ninadepina/bloktech/wiki/standards)
+* [Linters](https://github.com/ninadepina/bloktech/wiki/linters)
+* [Deployment](https://github.com/ninadepina/bloktech/wiki/deployment)
 ## Server-side
-* [Templating engine](https://github.com/cmda-bt/pt-course-20-21/wiki/templating)
-* [Database structure](https://github.com/cmda-bt/pt-course-20-21/wiki/database)
+* [Templating engine](https://github.com/ninadepina/bloktech/wiki/templating)
+* [Database structure](https://github.com/ninadepina/bloktech/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/cmda-bt/pt-course-20-21/wiki/javascript)
-* [Component](https://github.com/cmda-bt/pt-course-20-21/wiki/component)
+* [JavaScript concepts](https://github.com/ninadepina/bloktech/wiki/javascript)
+* [Component](https://github.com/ninadepina/bloktech/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/cmda-bt/pt-course-20-21/wiki/feedback)
-* [Progress](https://github.com/cmda-bt/pt-course-20-21/wiki/progress)
-* [Resources](https://github.com/cmda-bt/pt-course-20-21/wiki/resources)
+* [Feedback](https://github.com/ninadepina/bloktech/wiki/feedback)
+* [Progress](https://github.com/ninadepina/bloktech/wiki/progress)
+* [Resources](https://github.com/ninadepina/bloktech/wiki/resources)
