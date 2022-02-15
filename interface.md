@@ -1,4 +1,4 @@
 # Interface
 
 ## Wireframes
-<img src="bloktech/images/wireframes" width="375px" alt="wireframes">
+<img src="/images/wireframes" width="375px" alt="wireframes">
