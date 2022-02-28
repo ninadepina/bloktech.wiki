@@ -7,20 +7,20 @@ A matching app for dogs that are looking for an owner, and people who are lookin
 ---
 
 ## Research existing dating apps
-<details open>
+<details>
 <summary>Tinder</summary>
-Tinder is an online dating and geosocial networking application. Users "swipe right" to like or "swipe left" to dislike other users' profiles, which include their photo, a short bio, and a list of their interests. Tinder uses a "double opt-in" system where both users must match before they can exchange messages. [Wikipedia](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiHpZv3kKL2AhWO76QKHehHDzIQmhN6BAgoEAI&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTinder_(app)&usg=AOvVaw3b287PokWwS-7ZgBWaJjAE)
+Tinder is an online dating and geosocial networking application. Users "swipe right" to like or "swipe left" to dislike other users' profiles, which include their photo, a short bio, and a list of their interests. Tinder uses a "double opt-in" system where both users must match before they can exchange messages. [Wikipedia]('https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiHpZv3kKL2AhWO76QKHehHDzIQmhN6BAgoEAI&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTinder_(app)&usg=AOvVaw3b287PokWwS-7ZgBWaJjAE')
 
 </details>
 
-<details open>
+<details>
 <summary>Bumble</summary>
-Bumble is an online dating application. Profiles of potential matches are displayed to users, who can "swipe left" to reject a candidate or "swipe right" to indicate interest. [Wikipedia] (https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjdh_-1kaL2AhVMuKQKHW24APsQmhN6BAg1EAI&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBumble&usg=AOvVaw2lATYFX_1kHLFq1Ibm_sBl)
+Bumble is an online dating application. Profiles of potential matches are displayed to users, who can "swipe left" to reject a candidate or "swipe right" to indicate interest. [Wikipedia]('https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjdh_-1kaL2AhVMuKQKHW24APsQmhN6BAg1EAI&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBumble&usg=AOvVaw2lATYFX_1kHLFq1Ibm_sBl')
 
 </details>
 
-<details open>
+<details>
 <summary>Badoo</summary>
-Badoo is a dating-focused social network founded by Russian entrepreneur Andrey Andreev in 2006. It is headquartered in Limassol, Cyprus and London, United Kingdom, with offices in Malta, Russia and the United States. [Wikipedia] (https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjl-ZnEkaL2AhULuKQKHW7IB70QmhN6BAgjEAI&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBadoo&usg=AOvVaw1aOJx7CG2m_zRUxGDyp3oI)
+Badoo is a dating-focused social network founded by Russian entrepreneur Andrey Andreev in 2006. It is headquartered in Limassol, Cyprus and London, United Kingdom, with offices in Malta, Russia and the United States. [Wikipedia]("https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjl-ZnEkaL2AhULuKQKHW7IB70QmhN6BAgjEAI&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBadoo&usg=AOvVaw1aOJx7CG2m_zRUxGDyp3oI")
 
 </details>
