@@ -21,7 +21,7 @@ Tinder provides 3 filter options you can use to find your perfect match:
 | Filter by gender | Filter by age | Filter by distance |
 |:------------------:|:------------------:|:------------------:|
 | men, women or both (checkboxes) | you can choose a minimum and a maximum age, Tinder has a min. age of 18 (slider) | you can choose a maximum distance (slider) |   
-
+---
 </details>
 
 <details>
@@ -38,7 +38,7 @@ Tinder provides 3 filter options you can use to find your perfect match:
 | Filter by gender | Filter by age | Filter by distance | Additional filters
 |:------------------:|:------------------:|:------------------:|:------------------:|
 | men, women or everyone (checkboxes) | you can choose a minimum and a maximum age, Tinder has a min. age of 18 (slider) | you can choose a maximum distance (slider) | Bumble has a filter that lets you filter for different preferences (sports, pets, etc.) |
-
+---
 </details>
 
 <details>
@@ -55,5 +55,5 @@ Tinder provides 3 filter options you can use to find your perfect match:
 | Filter by gender | Filter by age | Filter by distance | Interests filters
 |:------------------:|:------------------:|:------------------:|:------------------:|
 | men, women or both (radio button) | you can choose a minimum and a maximum age, Tinder has a min. age of 18 (slider) | you can choose a maximum distance (input) | Badoo has a filter that lets you filter for different interests, you can search for hashtags (input) |
-
+---
 </details>
