@@ -11,6 +11,18 @@ A matching app for dogs that are looking for an owner, and people who are lookin
 <summary>Tinder</summary>
 Tinder is an online dating and geosocial networking application. Users "swipe right" to like or "swipe left" to dislike other users' profiles, which include their photo, a short bio, and a list of their interests. Tinder uses a "double opt-in" system where both users must match before they can exchange messages. <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiHpZv3kKL2AhWO76QKHehHDzIQmhN6BAgoEAI&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTinder_(app)&usg=AOvVaw3b287PokWwS-7ZgBWaJjAE" target="_blank">Wikipedia</a>
 
+### Login function
+
+### Filter function
+Tinder provides 3 filter options you can use to find your perfect match:
+| Filter by gender   | Filter by age      | Filter by distance |
+|:------------------:|:------------------:|:------------------:|
+| - men              | you can choose a   | you can choose a   |
+| - women            | minimum and a      | maximum distance   |
+| - everyone         | maximum age (      |                    |
+|                    | Tinder has a min.  |                    |
+|                    | age of 18)         |                    |
+
 </details>
 
 <details>
