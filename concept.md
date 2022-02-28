@@ -17,11 +17,8 @@ Tinder is an online dating and geosocial networking application. Users "swipe ri
 Tinder provides 3 filter options you can use to find your perfect match:
 | Filter by gender   | Filter by age      | Filter by distance |
 |:------------------:|:------------------:|:------------------:|
-| - men              | you can choose a   | you can choose a   |
-| - women            | minimum and a      | maximum distance   |
-| - everyone         | maximum age (      |                    |
-|                    | Tinder has a min.  |                    |
-|                    | age of 18)         |                    |
+| men, women or everyone | you can choose a minimum and a maximum age (Tinder has a min. age of 18) | you can choose a maximum distance |
+        
 
 </details>
 
