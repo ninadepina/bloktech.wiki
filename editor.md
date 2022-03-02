@@ -18,7 +18,7 @@ There are a lot of programming text editors out there, for this project I compai
 - A lot of things need to be done via plugins
 
 
-## VS Code
+## Visual Studio Code
 **Pros:**
 - OSX, Windows, Linux
 - Free
@@ -50,5 +50,12 @@ There are a lot of programming text editors out there, for this project I compai
 
 ---
 
+## My prefered editor
+I use Visual Studio Code. I like that it is easy to use, has a minimal design and provides a lot of extensions.
+
+---
+
 Sources:
 <a href='https://blog.xinhong.me/post/sublime-text-vs-vscode-vs-atom-performance-dec-2016/'>https://blog.xinhong.me/post/sublime-text-vs-vscode-vs-atom-performance-dec-2016/</a>
+<a href='https://www.codementor.io/@mattgoldspink/best-text-editor-atom-sublime-vim-visual-studio-code-du10872i7'>https://www.codementor.io/@mattgoldspink/best-text-editor-atom-sublime-vim-visual-studio-code-du10872i7</a>
+<a href='https://medium.com/swlh/sublime-text-vs-atom-vs-vs-code-vs-textmate-vs-rubymine-vs-vim-23bf336cc7bc'>https://medium.com/swlh/sublime-text-vs-atom-vs-vs-code-vs-textmate-vs-rubymine-vs-vim-23bf336cc7bc/</a>
