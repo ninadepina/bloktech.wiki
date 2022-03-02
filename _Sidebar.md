@@ -18,6 +18,7 @@
 ## Client-side
 * [JavaScript concepts](https://github.com/ninadepina/bloktech/wiki/javascript)
 * [Component](https://github.com/ninadepina/bloktech/wiki/component)
+* [Progressive enhancement](https://github.com/ninadepina/bloktech/wiki/enhancement)
 
 ## Meta 
 * [Feedback](https://github.com/ninadepina/bloktech/wiki/feedback)
