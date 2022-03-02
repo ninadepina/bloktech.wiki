@@ -6,8 +6,17 @@ During login or registration, information is entered on the client side. The ser
 
 
 ## Are you going to use web API's on the client to enhance the user experience?
-`API is the acronym for Application Programming Interface, which is a software intermediary that allows two applications to talk to each other.`
+`API is the acronym for Application Programming Interface, which is a software intermediary that allows two applications to talk to each other. A web API as the name suggests, is an API over the web which can be accessed using HTTP protocol.`
 
+<details open>
+<summary>Web APIs I want to use:</summary>
+- HTML Drag and Drop API (dropping images in register/signup)
+⋅⋅⋅Enables applications to use drag-and-drop features in browsers.
+- Geolocation API (filtering by distance)
+⋅⋅⋅Allows the user to provide their location to web applications.
+- Resize Observer API (resizing window)
+⋅⋅⋅Provides a performant mechanism by which code can monitor an element for changes to its size.
+</details>
 
 
 ## What will happen if JavaScript is disabled? Will it degrade gracefully to HTML & CSS?
