@@ -12,11 +12,11 @@ During login or registration, information is entered on the client side. The ser
 <summary>Web APIs I want to use:</summary>
 <dl>
     <dt>HTML Drag and Drop API (dropping images in register/signup)</dt>
-    <dd>⋅⋅⋅Enables applications to use drag-and-drop features in browsers.</dd>
+    <dd>Enables applications to use drag-and-drop features in browsers.</dd>
     <dt>Geolocation API (filtering by distance)</dt>
-    <dd>⋅⋅⋅Allows the user to provide their location to web applications.</dd>
+    <dd>Allows the user to provide their location to web applications.</dd>
     <dt>Resize Observer API (resizing window)</dt>
-    <dd>⋅⋅⋅Provides a performant mechanism by which code can monitor an element for changes to its size.</dd>
+    <dd>Provides a performant mechanism by which code can monitor an element for changes to its size.</dd>
 </dl>
 </details>
 
