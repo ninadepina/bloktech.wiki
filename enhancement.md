@@ -10,11 +10,16 @@ During login or registration, information is entered on the client side. The ser
 
 <details open>
 <summary>Web APIs I want to use:</summary>
-- HTML Drag and Drop API (dropping images in register/signup)
+<ul>
+    <li>HTML Drag and Drop API (dropping images in register/signup)</li>
+    <li>Geolocation API (filtering by distance)</li>
+    <li>Resize Observer API (resizing window)</li>
+</ul>
+- 
 ⋅⋅⋅Enables applications to use drag-and-drop features in browsers.
-- Geolocation API (filtering by distance)
+- 
 ⋅⋅⋅Allows the user to provide their location to web applications.
-- Resize Observer API (resizing window)
+- 
 ⋅⋅⋅Provides a performant mechanism by which code can monitor an element for changes to its size.
 </details>
 
