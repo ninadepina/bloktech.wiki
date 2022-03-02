@@ -24,4 +24,4 @@ During login or registration, information is entered on the client side. The ser
 ---
 
 ## What will happen if JavaScript is disabled? Will it degrade gracefully to HTML & CSS?
-
+Elements like registering or signing in won't be able without Javascript. The main look of the app will still be the same, as this is mainly built with HTML and CSS.
