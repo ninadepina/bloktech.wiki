@@ -1,4 +1,4 @@
-# Requirements List
+For my Job Stories I have drawn up the following Requirements:
 - Users are able to register an account
 - Users are able to log in and logout of their account
 - Users are able to (dis)like
