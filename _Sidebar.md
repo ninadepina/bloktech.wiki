@@ -1,8 +1,8 @@
 ## Concept
 * [Ideas & Concept](https://github.com/ninadepina/bloktech/wiki/Concept)
-* [Job Stories](https://github.com/ninadepina/bloktech/wiki/story)
-* [Requirements](https://github.com/ninadepina/bloktech/wiki/requirements)
-* [Interface](https://github.com/ninadepina/bloktech/wiki/interface)
+* [Job Stories](https://github.com/ninadepina/bloktech/wiki/JobStories)
+* [Requirements](https://github.com/ninadepina/bloktech/wiki/Requirements)
+* [Interface](https://github.com/ninadepina/bloktech/wiki/Interface)
 * [Design & Styling](https://github.com/ninadepina/bloktech/wiki/design)
 
 ## Configuration
