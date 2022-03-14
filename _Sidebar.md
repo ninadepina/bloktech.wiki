@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/ninadepina/bloktech/wiki/concept)
+* [Ideas & Concept](https://github.com/ninadepina/bloktech/wiki/Concept)
 * [Job Stories](https://github.com/ninadepina/bloktech/wiki/story)
 * [Requirements](https://github.com/ninadepina/bloktech/wiki/requirements)
 * [Interface](https://github.com/ninadepina/bloktech/wiki/interface)
