@@ -1,4 +1,3 @@
-# Text Editor
 There are a lot of programming text editors out there, for this project I compaired a few of them:
 
 
