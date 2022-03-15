@@ -1,4 +1,3 @@
-# Templating
 With a templating language you ensure that you can make the HTML dynamic. You can use this language to put a “placeholder” in your HTML that is later filled with data from the database. Often you can also use loops and conditions with a templating language.
 
 To decide which templating engine to use, I researched the three best known templating engines at the moment:
