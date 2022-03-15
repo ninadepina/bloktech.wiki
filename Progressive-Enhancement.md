@@ -1,4 +1,3 @@
-# Progressive Enhancement
 Progressive enhancement is a way of building websites and applications. It’s based on the idea that you should start by making your page work with just HTML, before adding anything else like CSS and JavaScript. Using progressive enhancement means users will be able to do what they need to do if any part of the stack fails. 
 
 ---
