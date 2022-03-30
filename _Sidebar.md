@@ -7,7 +7,7 @@
 
 ## Configuration
 * [License](https://github.com/ninadepina/bloktech/wiki/Licenses)
-* [Version Control](https://github.com/ninadepina/bloktech/wiki/git)
+* [Version Control](https://github.com/ninadepina/bloktech/wiki/Version-Control)
 * [Text Editor](https://github.com/ninadepina/bloktech/wiki/Text-Editor)
 * [Command Line](https://github.com/ninadepina/bloktech/wiki/cli)
 * [Coding standards](https://github.com/ninadepina/bloktech/wiki/standards)
