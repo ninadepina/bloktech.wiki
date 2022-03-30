@@ -6,8 +6,7 @@
 * [Design & Styling](https://github.com/ninadepina/bloktech/wiki/design)
 
 ## Configuration
-* [Readme](https://github.com/ninadepina/bloktech/wiki/Read)
-* [License](https://github.com/ninadepina/bloktech/wiki/licenses)
+* [License](https://github.com/ninadepina/bloktech/wiki/Licenses)
 * [Version Control](https://github.com/ninadepina/bloktech/wiki/git)
 * [Text Editor](https://github.com/ninadepina/bloktech/wiki/Text-Editor)
 * [Command Line](https://github.com/ninadepina/bloktech/wiki/cli)
