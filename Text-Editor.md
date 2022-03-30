@@ -56,7 +56,7 @@ I use Visual Studio Code. I like that it is easy to use, has a minimal design an
 
 ---
 
-Sources:
-[https://blog.xinhong.me/post/sublime-text-vs-vscode-vs-atom-performance-dec-2016/](https://blog.xinhong.me/post/sublime-text-vs-vscode-vs-atom-performance-dec-2016/)
-[https://www.codementor.io/@mattgoldspink/best-text-editor-atom-sublime-vim-visual-studio-code-du10872i7](https://www.codementor.io/@mattgoldspink/best-text-editor-atom-sublime-vim-visual-studio-code-du10872i7)
-[https://medium.com/swlh/sublime-text-vs-atom-vs-vs-code-vs-textmate-vs-rubymine-vs-vim-23bf336cc7bc](https://medium.com/swlh/sublime-text-vs-atom-vs-vs-code-vs-textmate-vs-rubymine-vs-vim-23bf336cc7bc)
+**Sources:**
+- [https://blog.xinhong.me/post/sublime-text-vs-vscode-vs-atom-performance-dec-2016/](https://blog.xinhong.me/post/sublime-text-vs-vscode-vs-atom-performance-dec-2016/)
+- [https://www.codementor.io/@mattgoldspink/best-text-editor-atom-sublime-vim-visual-studio-code-du10872i7](https://www.codementor.io/@mattgoldspink/best-text-editor-atom-sublime-vim-visual-studio-code-du10872i7)
+- [https://medium.com/swlh/sublime-text-vs-atom-vs-vs-code-vs-textmate-vs-rubymine-vs-vim-23bf336cc7bc](https://medium.com/swlh/sublime-text-vs-atom-vs-vs-code-vs-textmate-vs-rubymine-vs-vim-23bf336cc7bc)
