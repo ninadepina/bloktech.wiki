@@ -16,6 +16,7 @@ There are a lot of programming text editors out there, for this project I compai
 - Opening a file is relatively slow
 - A lot of things need to be done via plugins
 
+---
 
 ## Visual Studio Code
 **Pros:**
@@ -31,6 +32,7 @@ There are a lot of programming text editors out there, for this project I compai
 - Opening a file is relatively slow
 - A lot of options appear when typing
 
+---
 
 ## Sublime
 **Pros:**
