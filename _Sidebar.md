@@ -11,7 +11,7 @@
 * [Text Editor](https://github.com/ninadepina/bloktech/wiki/Text-Editor)
 * [Command Line](https://github.com/ninadepina/bloktech/wiki/CLI)
 * [Coding standards](https://github.com/ninadepina/bloktech/wiki/Coding-Standards)
-* [Linters](https://github.com/ninadepina/bloktech/wiki/linters)
+* [Linters](https://github.com/ninadepina/bloktech/wiki/Linters)
 * [Hosting provider](https://github.com/ninadepina/bloktech/wiki/hostingprovider)
 * [Deployment](https://github.com/ninadepina/bloktech/wiki/deployment)
 ## Server-side
