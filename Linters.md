@@ -23,6 +23,6 @@ A linter is a tool that analyzes code and helps you improve it. Linting is neces
 
 ---
 
-Sources:
-[https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important](https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important)
-[https://www.sitepoint.com/comparison-javascript-linting-tools/](https://www.sitepoint.com/comparison-javascript-linting-tools/)
+**Sources:**
+- [https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important](https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important)
+- [https://www.sitepoint.com/comparison-javascript-linting-tools/](https://www.sitepoint.com/comparison-javascript-linting-tools/)
