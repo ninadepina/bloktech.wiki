@@ -16,3 +16,5 @@ It's important to keep an uncluttered structure, this makes it easier for you (a
 
 ## Removing dead code
 Sometimes you have variables or pieces of code that you end up not using. To keep all files neat and clean, I remove these pieces of code. ypu can recognize unused code by the not lit up variables or the underline on the code.
+![display](https://user-images.githubusercontent.com/89778503/160904864-4d6aa576-e59d-4e29-9bf6-5dfc4a183532.png)
+![display](https://user-images.githubusercontent.com/89778503/160904872-2ec0644e-1eda-4581-8ebe-11ddb05d296d.png)
