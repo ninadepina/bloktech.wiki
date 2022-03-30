@@ -5,17 +5,17 @@ For version control, I use [GIT](https://git-scm.com). GIT is an open soure vers
 ## Writing commit messages
 The goal is to make as many commit messages as possible, to keep everything as organised as possible. When writing commit messages I want to make my commit messages as short and clear as possible.
 
-### Go to correct folder
+### 1. Go to correct folder
 ```
 cd bloktech/bloktech.wiki
 ```
 
-### Add files to folder
+### 2. Add files to folder
 ```
 git add .
 ```
 
-### Write a commit message
+### 3. Write a commit message
 ```
 git commit -m "commit message here"
 ```
@@ -26,7 +26,7 @@ git commit -m "commit message here"
 [Hotfix] name of change here
 ```
 
-### Pushing local content to GitHub
+### 4. Pushing local content to GitHub
 ```
 git push
 ```
