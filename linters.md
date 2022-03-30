@@ -1,1 +1,27 @@
-# Linters
+A linter is a tool that analyzes code and helps you improve it. Linting is necessary to ensure your code is free of any issues and errors.
+
+**How to lint?**
+1. Write the code.
+2. Compile it.
+3. Analyze it with the linter.
+4. Review the bugs identified by the tool.
+5. Make changes to the code to resolve the bugs.
+6. Link modules once the code is clean.
+7. Analyze them with the linter.
+8. Do manual code reviews.
+
+---
+
+## ESLint vs JSHint vs JSLint
+| [ESLint](https://github.com/eslint/eslint) | [JSHint](https://github.com/jshint/jshint) | [JSLint](https://github.com/reid/node-jslint)
+| - | - | - |
+| 1st best JavaScript tool | 2nd best JavaScript tool | Long existing JavaScript tool |
+| 24,713,701 weekly downloads | 482,195 weekly downloads | 35,550 weekly downloads |
+| Lots of rules | Basic rules | Strict and not configurable |
+| Understandable warnings/errors | Confusing warnings/errors |
+| Customisable | Less customisable than ESLint | Can’t add custom rules |
+
+---
+
+Sources:
+[https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important](https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important)
