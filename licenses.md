@@ -9,6 +9,7 @@ I researched three different types of licenses for this project:
 **Cons:**
 - Limitations on reliability, liability and warranty
 
+---
 
 ## Apache License 2.0
 **Pros:**
@@ -17,6 +18,7 @@ I researched three different types of licenses for this project:
 **Cons:**
 - R
 
+---
 
 ## GNU General Public License v3
 **Pros:**
