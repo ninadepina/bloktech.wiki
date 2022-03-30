@@ -9,3 +9,5 @@ Command Line Interface (CLI) is an interface with only lines of text. An user ca
 ---
 
 ## My CLI theme
+![display](https://user-images.githubusercontent.com/89778503/160901557-3d37eb54-6cfa-49b0-9f23-4f16707ae45e.png)
+
