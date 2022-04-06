@@ -4,62 +4,36 @@ There are a lot of programming text editors out there, for this project I compai
 ## Atom
 | Pros: | Cons: |
 | --- | --- |
-| - OSX, Windows, Linux | - Relatively long launch time (3.75s) |
-| - Free | - Opening a new window is relatively slow (2.42s) |
-| - A lot of shortcuts | - Opening a file is relatively slow |
-| - Autocomplete | - A lot of things need to be done via plugins |
-| - Integrated spell-check |
-| - Find and replace |
-
-
-
-
-<!-- **Pros:**
-- OSX, Windows, Linux
-- Free
-- A lot of shortcuts
-- Autocomplete
-- Integrated spell-check
-- Find and replace
-
-**Cons:**
-- Relatively long launch time (3.75s)
-- Opening a new window is relatively slow (2.42s)
-- Opening a file is relatively slow
-- A lot of things need to be done via plugins -->
+| OSX, Windows, Linux | Relatively long launch time (3.75s) |
+| Free | Opening a new window is relatively slow (2.42s) |
+| A lot of shortcuts | Opening a file is relatively slow |
+| Autocomplete | A lot of things need to be done via plugins |
+| Integrated spell-check |
+| Find and replace |
 
 ---
 
 ## Visual Studio Code
-**Pros:**
-- OSX, Windows, Linux
-- Free
-- Nice plugin (extensions) ecosystem
-- Built in debugger
-- Easy to use (also for beginners)
-
-**Cons:**
-- Relatively long launch time (3.5s)
-- Opening a new window is relatively slow (2.17s)
-- Opening a file is relatively slow
-- A lot of options appear when typing
+| Pros: | Cons: |
+| --- | --- |
+| OSX, Windows, Linux | Relatively long launch time (3.5s) |
+| Free | Opening a new window is relatively slow (2.17s) |
+| Nice plugin (extensions) ecosystem | Opening a file is relatively slow |
+| Built in debugger | A lot of options appear when typing |
+| Easy to use (also for beginners) |
 
 ---
 
 ## Sublime
-**Pros:**
-- OSX, Windows, Linux
-- Relatively short launch time (0.46s)
-- Opening a new window is relatively quick (0.33s)
-- Opening a file is relatively quick
-- Only uses around 95MB
-- Free trial
-- A lot of packages and themes
-
-**Cons:**
-- $99 licence
-- Slightly more difficult for new users 
-- No debugging options
+| Pros: | Cons: |
+| --- | --- |
+| OSX, Windows, Linux | $99 licence |
+| Relatively short launch time (0.46s) | Slightly more difficult for new users |
+| Opening a new window is relatively quick (0.33s) | No debugging options |
+| Opening a file is relatively quick |
+| Only uses around 95MB |
+| Free trial |
+| A lot of packages and themes |
 
 ---
 
