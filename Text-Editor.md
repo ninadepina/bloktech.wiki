@@ -2,7 +2,19 @@ There are a lot of programming text editors out there, for this project I compai
 
 
 ## Atom
-**Pros:**
+| Pros: | Cons: |
+| --- | --- |
+| - OSX, Windows, Linux | - Relatively long launch time (3.75s) |
+| - Free | - Opening a new window is relatively slow (2.42s) |
+| - A lot of shortcuts | - Opening a file is relatively slow |
+| - Autocomplete | - A lot of things need to be done via plugins |
+| - Integrated spell-check |
+| - Find and replace |
+
+
+
+
+<!-- **Pros:**
 - OSX, Windows, Linux
 - Free
 - A lot of shortcuts
@@ -14,7 +26,7 @@ There are a lot of programming text editors out there, for this project I compai
 - Relatively long launch time (3.75s)
 - Opening a new window is relatively slow (2.42s)
 - Opening a file is relatively slow
-- A lot of things need to be done via plugins
+- A lot of things need to be done via plugins -->
 
 ---
 
