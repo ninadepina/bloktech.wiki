@@ -1,3 +1,12 @@
+## Concept ideas
+- A 'normal' dating app
+- Matching people based on their sport interests
+- Matching pets to an owner
+- Matching people based on their hobbies
+
+---
+
+## Chosen concept
 A matching app for dogs that are looking for an owner, and people who are looking to adopt a dog.
 - **Target audience:** everyone (18+) who is looking to adopt a dog, and shelters who want to put their dog(s) up for adoption
 - **Look and feel of the application:** modern, simple, clean
@@ -15,7 +24,7 @@ Tinder is an online dating and geosocial networking application. Users "swipe ri
 ### Filter function
 Tinder provides 3 filter options you can use to find your perfect match:
 | Filter by gender | Filter by age | Filter by distance |
-|:------------------:|:------------------:|:------------------:|
+|:-:|:-:|:-:|
 | men, women or both (checkboxes) | you can choose a minimum and a maximum age, Tinder has a min. age of 18 (slider) | you can choose a maximum distance (slider) |  
 
 ---
