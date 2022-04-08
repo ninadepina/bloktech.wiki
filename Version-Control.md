@@ -7,17 +7,17 @@ The goal is to make as many commit messages as possible, to keep everything as o
 
 ### 1. Go to correct folder
 ```
-cd bloktech/bloktech.wiki
+$ cd bloktech/bloktech.wiki
 ```
 
 ### 2. Add files to folder
 ```
-git add .
+$ git add .
 ```
 
 ### 3. Write a commit message
 ```
-git commit -m "commit message here"
+$ git commit -m "commit message here"
 ```
 **Commit message structure:**
 ```
@@ -28,7 +28,7 @@ git commit -m "commit message here"
 
 ### 4. Pushing local content to GitHub
 ```
-git push
+$ git push
 ```
 
 ---
