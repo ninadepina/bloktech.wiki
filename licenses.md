@@ -2,7 +2,7 @@ I researched three different types of licenses for this project:
 
 ## MIT
 | Permissions: | Conditions: | Limitations: |
-| --- | --- | --- |
+| :---: | :---: | :---: |
 | Private use | License notice | Reliability |
 | Commercial use | Copyright notice | Liability |
 | Modification |   | Warranty |
@@ -12,7 +12,7 @@ I researched three different types of licenses for this project:
 
 ## GNU General Public License v3
 | Permissions: | Conditions: | Limitations: |
-| --- | --- | --- |
+| :---: | :---: | :---: |
 | Private use | License notice | Reliability |
 | Commercial use | Copyright notice | Liability |
 | Patent use | Changes released under same license | Warranty |
@@ -23,7 +23,7 @@ I researched three different types of licenses for this project:
 
 ## Apache License 2.0
 | Permissions: | Conditions: | Limitations: |
-| --- | --- | --- |
+| :---: | :---: | :---: |
 | Private use | License notice | Reliability |
 | Commercial use | Copyright notice | Liability |
 | Patent use | Changes must be stated | Warranty |
