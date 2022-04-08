@@ -14,7 +14,7 @@ A linter is a tool that analyzes code and helps you improve it. Linting is neces
 
 ## ESLint vs JSHint vs JSLint
 | [ESLint](https://github.com/eslint/eslint) | [JSHint](https://github.com/jshint/jshint) | [JSLint](https://github.com/reid/node-jslint)
-| - | - | - |
+| :-: | :-: | :-: |
 | 1st best JavaScript tool | 2nd best JavaScript tool | Long existing JavaScript tool |
 | 24,713,701 weekly downloads | 482,195 weekly downloads | 35,550 weekly downloads |
 | Lots of rules | Basic rules | Strict and not configurable |
@@ -23,6 +23,6 @@ A linter is a tool that analyzes code and helps you improve it. Linting is neces
 
 ---
 
-**Sources:**
-- [https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important](https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important)
-- [https://www.sitepoint.com/comparison-javascript-linting-tools/](https://www.sitepoint.com/comparison-javascript-linting-tools/)
+### Sources:
+- Bellairs, R. (2019, March 19). _What Is Lint Code? And Why Is Linting Important?_ Perforce Software. Retrieved March 13, 2022, from https://www.perforce.com/blog/qac/what-lint-code-and-why-linting-important
+- Hartikainen, J. (2015, March 15). _A Comparison of JavaScript Linting Tools - SitePoint._ SitePoint. Retrieved March 13, 2022, from https://www.sitepoint.com/comparison-javascript-linting-tools/
