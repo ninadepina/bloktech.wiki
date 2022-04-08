@@ -12,8 +12,6 @@ Tinder is an online dating and geosocial networking application. Users "swipe ri
 **Target audience:** Everyone above the age of 18, sexuality doesn't matter.
 **User intentions:** Depends per person, some use it to get to know new people, others just for hookups and the main usage is to date.
 
-### Login/register function
-
 ### Filter function
 Tinder provides 3 filter options you can use to find your perfect match:
 | Filter by gender | Filter by age | Filter by distance |
@@ -28,8 +26,6 @@ Bumble is an online dating application. Profiles of potential matches are displa
 **Target audience:** Everyone above the age of 18, sexuality doesn't matter.
 **User intentions:** Bumble is used to meet new people, their are even different Bumble apps that focus on business or finding friends.
 
-### Login/register function
-
 ### Filter function
 Tinder provides 3 filter options you can use to find your perfect match:
 | Filter by gender | Filter by age | Filter by distance | Additional filters
@@ -43,8 +39,6 @@ Badoo is a dating-focused social network founded by Russian entrepreneur Andrey 
 
 **Target audience:** Everyone above the age of 18, sexuality doesn't matter.
 **User intentions:** Badoo is used to meet new people.
-
-### Login/register function
 
 ### Filter function
 Tinder provides 3 filter options you can use to find your perfect match:
