@@ -5,7 +5,7 @@ const back_button = document.querySelector('.account section > button')
 (names of the variables are in lower case and an underscore is used in between words)
 ```
 
-2. Than the EventListener
+2. Then the EventListener
 ```javascript
 back_button.addEventListener("click", () => {
     history.back();
