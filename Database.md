@@ -37,4 +37,4 @@ const connectDB = () => {
 
 module.exports = connectDB;
 ```
-In my `.env` file `process.env.DB_URI` is declared.
+In my `.env` file `process.env.DB_URI`(database URI) is declared.
