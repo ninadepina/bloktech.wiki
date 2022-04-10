@@ -1,6 +1,6 @@
 ## Concept
 * [💡Ideas & Concept](https://github.com/ninadepina/bloktech/wiki/Concept)
-* [🔬Competition research](https://github.com/ninadepina/bloktech/wiki/Concept)
+* [🔬Competition research](https://github.com/ninadepina/bloktech/wiki/Competition)
 * [👩🏽‍💻Job Stories](https://github.com/ninadepina/bloktech/wiki/Job-Stories)
 * [📄Requirements](https://github.com/ninadepina/bloktech/wiki/Requirements)
 * [📱Interface](https://github.com/ninadepina/bloktech/wiki/Interface)
