@@ -17,6 +17,7 @@
 ## Server-side
 * [🧷Templating engine](https://github.com/ninadepina/bloktech/wiki/Templating)
 * [💻Database structure](https://github.com/ninadepina/bloktech/wiki/database)
+* [📦Packages](https://github.com/ninadepina/bloktech/wiki/packages)
 
 ## Client-side
 * [JavaScript concepts](https://github.com/ninadepina/bloktech/wiki/javascript)
