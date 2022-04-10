@@ -1,0 +1,47 @@
+## Research existing dating apps
+### Tinder
+Tinder is an online dating and geosocial networking application. Users "swipe right" to like or "swipe left" to dislike other users' profiles, which include their photo, a short bio, and a list of their interests. Tinder uses a "double opt-in" system where both users must match before they can exchange messages. [Wikipedia](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiHpZv3kKL2AhWO76QKHehHDzIQmhN6BAgoEAI&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTinder_(app)&usg=AOvVaw3b287PokWwS-7ZgBWaJjAE)
+
+**Target audience:** Everyone above the age of 18, sexuality doesn't matter.
+**User intentions:** Depends per person, some use it to get to know new people, others just for hookups and the main usage is to date.
+
+### Filter function
+Tinder provides 3 filter options you can use to find your perfect match:
+| Filter by gender | Filter by age | Filter by distance |
+|:-:|:-:|:-:|
+| men, women or both (checkboxes) | you can choose a minimum and a maximum age, Tinder has a min. age of 18 (slider) | you can choose a maximum distance (slider) |  
+
+---
+
+### Bumble
+Bumble is an online dating application. Profiles of potential matches are displayed to users, who can "swipe left" to reject a candidate or "swipe right" to indicate interest. [Wikipedia](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjdh_-1kaL2AhVMuKQKHW24APsQmhN6BAg1EAI&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBumble&usg=AOvVaw2lATYFX_1kHLFq1Ibm_sBl)
+
+**Target audience:** Everyone above the age of 18, sexuality doesn't matter.
+**User intentions:** Bumble is used to meet new people, their are even different Bumble apps that focus on business or finding friends.
+
+### Filter function
+Tinder provides 3 filter options you can use to find your perfect match:
+| Filter by gender | Filter by age | Filter by distance | Additional filters
+|:------------------:|:------------------:|:------------------:|:------------------:|
+| men, women or everyone (checkboxes) | you can choose a minimum and a maximum age, Tinder has a min. age of 18 (slider) | you can choose a maximum distance (slider) | Bumble has a filter that lets you filter for different preferences (sports, pets, etc.) |
+
+---
+
+### Badoo
+Badoo is a dating-focused social network founded by Russian entrepreneur Andrey Andreev in 2006. It is headquartered in Limassol, Cyprus and London, United Kingdom, with offices in Malta, Russia and the United States. [Wikipedia](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjl-ZnEkaL2AhULuKQKHW7IB70QmhN6BAgjEAI&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBadoo&usg=AOvVaw1aOJx7CG2m_zRUxGDyp3oI)
+
+**Target audience:** Everyone above the age of 18, sexuality doesn't matter.
+**User intentions:** Badoo is used to meet new people.
+
+### Filter function
+Tinder provides 3 filter options you can use to find your perfect match:
+| Filter by gender | Filter by age | Filter by distance | Interests filters
+|:------------------:|:------------------:|:------------------:|:------------------:|
+| men, women or both (radio button) | you can choose a minimum and a maximum age, Tinder has a min. age of 18 (slider) | you can choose a maximum distance (input) | Badoo has a filter that lets you filter for different interests, you can search for hashtags (input) |
+
+---
+
+### Sources:
+- _Bumble - Date, Meet, Network Better._ (n.d.). Bumble. https://bumble.com
+- _Meet New People on Badoo, Make Friends, Chat, Flirt._ (n.d.). Badoo. https://badoo.com
+- Tinder. (n.d.). Tinder | _Dating, Make Friends & Meet New People._ https://tinder.com
