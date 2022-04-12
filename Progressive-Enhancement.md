@@ -5,6 +5,9 @@ Progressive enhancement is a way of building websites and applications. It’s b
 ## What will be done server-side, what will be done client-side?
 During login or registration, information is entered on the client side. The server-side checks this information, and sends a response if something is not entered correctly. When everything has been entered correctly, the server-side also sends a response that all went well.
 
+![](https://user-images.githubusercontent.com/89778503/163061639-872ea5f6-9860-4352-a119-e27aa9013908.png)
+![](https://user-images.githubusercontent.com/89778503/163061645-88aae9c1-62b3-46ee-8bb4-e3d196574609.png)
+
 ---
 
 ## Are you going to use web API's on the client to enhance the user experience?
