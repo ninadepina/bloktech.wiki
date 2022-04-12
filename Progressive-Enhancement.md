@@ -13,7 +13,7 @@ During login or registration, information is entered on the client side. The ser
 ## Are you going to use web API's on the client to enhance the user experience?
 `API is the acronym for Application Programming Interface, which is a software intermediary that allows two applications to talk to each other. A web API as the name suggests, is an API over the web which can be accessed using HTTP protocol.`
 
-### Web APIs I want to use:
+### Web APIs I **might** want to use:
 <dl>
     <dt>HTML Drag and Drop API (dropping images in register/signup)</dt>
     <dd>Enables applications to use drag-and-drop features in browsers.</dd>
@@ -22,6 +22,15 @@ During login or registration, information is entered on the client side. The ser
     <dt>Resize Observer API (resizing window)</dt>
     <dd>Provides a performant mechanism by which code can monitor an element for changes to its size.</dd>
 </dl>
+
+### Web API I **actually** used:
+```javascript
+// history Web API
+back_button.addEventListener("click", () => {
+    history.back();
+});
+```
+`history.back()` or `history.go(-1)` causes the browser to move back one page in the session history. This is great to implement if you have a page that can be accessed from multiple places and you want the user to go back to the page they came from (and not a page you chose). If there is no previous page, `history.back()` does nothing.
 
 ---
 
