@@ -21,7 +21,6 @@
 * [📦Packages](https://github.com/ninadepina/bloktech/wiki/packages)
 
 ## Client-side
-* [JavaScript concepts](https://github.com/ninadepina/bloktech/wiki/javascript)
 * [🖱Component](https://github.com/ninadepina/bloktech/wiki/component)
 * [📈Progressive enhancement](https://github.com/ninadepina/bloktech/wiki/Progressive-Enhancement)
 
