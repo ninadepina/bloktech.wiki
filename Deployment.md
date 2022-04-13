@@ -8,7 +8,7 @@ web:node index.js
 
 - Changing the port
 ```javascript
-let PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3000;
 ```
 
 - Running on node instead of nodemon
