@@ -1,7 +1,8 @@
 ## Variables
 - Names of variables are all in lowercase
 - In variable names, an underscore is used in between words
-- Using `const` and `let` instead of `var`. 
+- Comments and selectors are placed in between `"`, **NOT** in between `'`
+- Using `const` and `let` instead of `var`
 > Var declarations are globally scoped or function scoped while let and const are block scoped. [[freecodecamp]](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiZmuG5t-72AhWQyaQKHWdbD2AQFnoECA0QAw&url=https%3A%2F%2Fwww.freecodecamp.org%2Fnews%2Fvar-let-and-const-whats-the-difference%2F&usg=AOvVaw3_obNHrc7z8yV1C7FkjVAs)
 
 ---
