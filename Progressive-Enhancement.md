@@ -11,7 +11,7 @@ During login or registration, information is entered on the client side. The ser
 ---
 
 ## Are you going to use web API's on the client to enhance the user experience?
-`API is the acronym for Application Programming Interface, which is a software intermediary that allows two applications to talk to each other. A web API as the name suggests, is an API over the web which can be accessed using HTTP protocol. [[MuleSoft]](https://www.mulesoft.com/resources/api/what-is-an-api)`
+`API is the acronym for Application Programming Interface, which is a software intermediary that allows two applications to talk to each other. A web API as the name suggests, is an API over the web which can be accessed using HTTP protocol. [[MuleSoft](https://www.mulesoft.com/resources/api/what-is-an-api)]`
 
 ### Web APIs I **might** want to use:
 <dl>
