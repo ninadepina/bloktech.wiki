@@ -1,4 +1,4 @@
-Pawfinder a matching application for foster pets to find their new home. The application is now only suitable for desktop. The application uses ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)(with Handlebars), ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) and ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E).
+Pawfinder a matching application for foster pets to find their new home. The application is now only suitable for desktop. The application uses HTML5(with Handlebars), CSS3 and JavaScript.
 
 ---
 
@@ -192,16 +192,11 @@ if (form_signup) {
 As you can see it checks if `item.value.length != 0`. There is one exception, the email address. When checking an email address, it uses something called a regular expression. Which is basically just a string of characters that specifies a search pattern in text. I will break down the regular expression I am using:
 
 ![Regular Expression Break Down](https://user-images.githubusercontent.com/89778503/163179571-79e46738-997c-47da-be8b-fbc74fde2045.png)
+__Source of RegExp: https://codepen.io/FlorinPop17/pen/OJJKQeK__
 
 The blue parts make sure every characters before and after the '@' are correct, the grey part makes sure the email address contains an '@' and the orange part makes sure the email address ends with a '.' and after the '.' contains 2 or more letters.
 
--
 
-### API
+
+### Using an API
 See [here](https://github.com/ninadepina/bloktech/wiki/Progressive-Enhancement#web-api-i-actually-used)
-
-
----
-
-### Source
-- Pop, F. (n.d.). _Form Validation - #073 of #100Days100Projects._ CodePen. https://codepen.io/FlorinPop17/pen/OJJKQeK
