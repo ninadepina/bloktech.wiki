@@ -21,6 +21,8 @@ let PORT = process.env.PORT || 3000;
 - When also using a database, add this to Heroku
 ![Database Connection Heroku](https://user-images.githubusercontent.com/89778503/162616650-ed164d9c-2587-40e4-af29-88b3d87a7da6.png)
 
+Other things in your `.env` file also need to be added here, e.g. `SESSION_SECRET`.
+
 ---
 
 My application on Heroku: https://pawfinder-tech.herokuapp.com/
