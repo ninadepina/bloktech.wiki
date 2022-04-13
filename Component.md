@@ -3,7 +3,73 @@ Pawfinder a matching application for foster pets to find their new home. The app
 ---
 
 ## HTML
-blabla
+I am using HTML with Handlebars. This results in the following folder structure:
+
+![Views Folder Structure](https://user-images.githubusercontent.com/89778503/163197931-350e9d0b-db98-4534-9f53-a00e777b26b3.png)
+
+The `main.handlebars` file contains the HTML boilerplate. In all the other files a different body is being loaded.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Nina Vens">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawfinder: adopt a pet</title>
+    {{!-- stylesheets --}}
+    <link href="static/styles/style.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&display=swap"/>
+    {{!-- favicon --}}
+    <link rel="shortcut icon" href="/static/images/favicon.ico" type="image/x-icon"/>
+    {{!-- auto reload localhost --}}
+    <script type="text/javascript" src="https://livejs.com/live.js"></script>
+</head>
+<body>
+
+    {{{body}}}
+
+    <script src="../../static/scripts/script.js"></script>
+</body>
+</html>
+```
+
+When using a header and/or footer, you create an extra folder called `partials` and add the `header.handlebars` and/or `footer.handlebars` in there. You will be able to use the header/footer in your files by placing `{{>header}}` above the <main> and/or `{{>footer}}` under the <main>.
+
+### If loops in Handlebars
+I use an if loop to display (or not to display) an error. It checks if there's an error, if the answer is yes it will show the error, otherwise it skips the loop.
+```html
+{{#if  messages.error}}
+    <p class="error_message">{{ messages.error }}</p>
+{{/if}}
+```
+
+### Getting data from the database
+On my account page, I want to be able to display the users information. In the get route of this page I put the information I want to take with me to the page.
+```javascript
+app.get("/account", isLoggedIn, (req, res) => {
+    res.render('account', {
+        name: req.user.name,
+        email: req.user.email
+    });
+});
+```
+Thereafter I show this information on the page.
+```html
+<main class="account">
+    <section>
+        <button>< back to previous page</button>
+        <form>
+            <h1>Account of <span>{{ name }}</span></h1>
+            <label for="name">Name</label>
+            <input type="text" name="name" id="name" value="{{ name }}">
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" value="{{ email }}">
+            <input type="submit" value="Save">
+        </form>
+    </section>
+</main>
+```
 
 ---
 
@@ -86,10 +152,10 @@ Under the general CSS, the page specific CSS is being declared:
 ---
 
 ## JavaScript
-When registering an account, it is important to fill in every input field. To make sure every user does that, a JavaScript file checks that when the [Sign In] button is pressed.
+When registering an account, it is important to fill in every input field. To make sure every user does that, a JavaScript file checks that when the [Sign In] button is pressed. You could also use `:valid` and `:invalid` to show the user if an input is filled in, but as you will see in a few seconds I also used something to check if the email address is valid, you're not able to check this with `:valid`.
 ```javascript
 // if emailaddress meets all requirements
-function regex(email) {
+const regex = (email) => {
     return /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/.test(email);
 }
 
@@ -192,11 +258,30 @@ if (form_signup) {
 As you can see it checks if `item.value.length != 0`. There is one exception, the email address. When checking an email address, it uses something called a regular expression. Which is basically just a string of characters that specifies a search pattern in text. I will break down the regular expression I am using:
 
 ![Regular Expression Break Down](https://user-images.githubusercontent.com/89778503/163179571-79e46738-997c-47da-be8b-fbc74fde2045.png)
-__Source of RegExp: https://codepen.io/FlorinPop17/pen/OJJKQeK__
+_Source of RegExp: https://codepen.io/FlorinPop17/pen/OJJKQeK_
 
 The blue parts make sure every characters before and after the '@' are correct, the grey part makes sure the email address contains an '@' and the orange part makes sure the email address ends with a '.' and after the '.' contains 2 or more letters.
 
 
+### How did I construct the Javascript file?
+1. Start with the variables
+```javascript
+const back_button = document.querySelector('.account section > button')
+// (names of the variables are in lower case and an underscore is used in between words)
+```
+
+2. Then the EventListener
+```javascript
+back_button.addEventListener("click", () => {
+    history.back();
+});
+```
+
 
 ### Using an API
 See [here](https://github.com/ninadepina/bloktech/wiki/Progressive-Enhancement#web-api-i-actually-used)
+
+---
+
+### Coding Standards
+Can be found [here](https://github.com/ninadepina/bloktech/wiki/Coding-Standards)
